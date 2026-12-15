@@ -15,6 +15,7 @@
 - Decision: organize the README around recurring engineering themes and 3–5 representative public projects instead of appending every project or maintaining an exhaustive technology inventory.
 - Why: readers need a fast, coherent explanation; breadth remains discoverable through repositories while the profile emphasizes differentiated, evidenced work.
 - Reconsideration trigger: a different audience or role requires a purpose-built profile variant.
+- Superseded in part by: PROFILE-D005. The 3–5 project depth limit remains; breadth now uses a compact capability map.
 
 ## PROFILE-D003 — Evidence-gated experiments; ideas excluded
 
@@ -31,3 +32,12 @@
 - Decision: agents or scheduled checks may evaluate the significance gate and prepare a candidate. Public publication remains an explicit reviewed action.
 - Why: evidence retrieval can be automated; public attribution, confidentiality, and positioning still require accountable review.
 - Reconsideration trigger: an approved-public dataset and automated policy checks demonstrate safe end-to-end release behavior.
+
+## PROFILE-D005 — Capability breadth with progressive project depth
+
+- Date: 2026-12-16
+- Status: accepted
+- Decision: cover all current core capability families in a compact evidence map, give narrative depth to 3–5 representative projects, and route narrower outcome-bearing experiments through a clearly labeled labs section.
+- Why: GitHub recommends showcasing skills and 3–5 best projects, while reviewer discussions consistently favor a few understandable, well-documented projects over exhaustive repository or badge inventories. The capability map preserves breadth without treating every project as equally mature.
+- Rejected alternative: list every repository or give all projects equal descriptions. This would weaken scanability, blur maturity differences, and duplicate information owned by project READMEs.
+- Reconsideration trigger: a dedicated public portfolio index or a materially different target audience can own broader project-level navigation.

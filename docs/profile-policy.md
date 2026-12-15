@@ -6,7 +6,19 @@ Source of truth for: selection, significance, experiment inclusion, and refresh 
 
 ## Purpose and audience
 
-The profile gives recruiters, engineers, and collaborators a truthful 30–90 second view of recurring engineering themes and routes them to representative public repositories. It does not attempt to cover every project, technology, experiment, or recent commit.
+The profile gives recruiters, engineers, and collaborators a truthful 30–90 second view of recurring engineering themes. It covers all current core capability families through a compact evidence map, while routing deeper attention to a small set of representative public repositories. It does not give every project, technology, experiment, or recent commit equal space.
+
+## Information architecture
+
+Use progressive depth:
+
+1. a short identity and positioning statement;
+2. a compact capability-to-evidence map covering the current core skill families;
+3. 3–5 representative projects with a problem, engineering approach, and material boundary;
+4. an optional selected-labs route for evidence-gated experiments that add distinct signal;
+5. recurring engineering practices and a compact technology context.
+
+The profile explains what to inspect. Each linked project README owns setup, architecture, tests, results, history, and detailed limitations.
 
 ## Significance gate
 
@@ -62,6 +74,12 @@ Raw ideas, proposed architectures, discussion-only concepts, copied exercises, a
 Keep 3–5 representative projects. Prefer evidence strength, distinctiveness, public safety, maintained links, and alignment with current direction. Do not select projects merely to maximize technology coverage.
 
 When replacing a project, record the reason in `docs/decisions.md`: stronger evidence, clearer differentiation, changed direction, stale/inaccessible repository, confidentiality, or corrected attribution. Removal from the profile does not mean the engineering work was invalid; it means another item communicates the current public purpose better.
+
+## Evidence requests
+
+Before a material rewrite, ask the private KB for a revision-pinned projection. The request identifies whether it is portfolio-wide or for one project, the audience, question, topics, perspective, technical depth, length/publication constraints, accepted evidence states, and freshness requirement.
+
+The response should supply claim and project references, evidence strength, maturity, public-safety status, limitations, selection rationale, omitted alternatives, and the smallest next investigation for unresolved gaps. A gap request can enter KB recovery work, but it does not justify public wording until a later verified projection is returned. The profile still applies its own significance and release gates.
 
 ## Release checklist
 

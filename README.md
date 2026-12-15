@@ -1,35 +1,49 @@
 # Hi, I'm Koushik Ambadi
 
-I’m a Data & AI engineer building evidence-grounded developer tools, retrieval systems, and reliable AI-assisted workflows.
+I’m a Data & AI engineer building source-grounded retrieval, developer tools, and dependable AI-assisted systems.
 
-I’m most interested in systems where models are useful but should not be the final authority. My projects combine deterministic rules, typed contracts, traceable evidence, evaluation, and human approval with LLMs or learned components where they add real value.
+My recurring design principle is simple: learned models can propose or rank, but authoritative data, deterministic checks, traceable evidence, and explicit approval should control consequential outcomes.
 
-## What I build
+## Core engineering capabilities
 
-- **Source-grounded retrieval and evaluation** — canonical document models, provenance-aware chunks, controlled datasets, lexical and dense retrieval, reranking, and reproducible comparisons.
-- **Code intelligence and developer tooling** — compiler-derived facts, bounded graph analysis, policy checks, review evidence, and carefully scoped model-assisted remediation.
-- **Reliable AI workflows** — deterministic-first decisions, structured interfaces, explicit failure behavior, approval gates, and audit-friendly persistence.
-- **Data and experimentation systems** — extraction, ranking, validation, synthetic fixtures, and clear separation between measured results, interpretation, and open questions.
-
-## Representative projects
-
-| Project | Engineering focus |
+| Capability | Evidence in public projects |
 |---|---|
-| [TestRX Retriever](https://github.com/Koushik-Ambadi/testrx_retriever) | Source-grounded document retrieval with canonical parsing, benchmark construction, comparable retrieval strategies, and recorded evaluation limits. |
-| [Review Agent](https://github.com/Koushik-Ambadi/reviewAgent) | Evidence-backed code review combining compiler analysis, graph exploration, policy evaluation, and bounded AI assistance. |
-| [Review MCP](https://github.com/Koushik-Ambadi/review_mcp) | A focused MCP boundary over saved review evidence, policies, and tools with explicit contracts and failure responses. |
-| [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service) | A FastAPI workflow that prefers governed terminology, proposes missing names with an LLM, and requires approval before acceptance. |
+| Retrieval, RAG foundations & evaluation | [TestRX Retriever](https://github.com/Koushik-Ambadi/testrx_retriever) · [TestRX service](https://github.com/Koushik-Ambadi/testrxProduction) |
+| Compiler-backed code intelligence & migration | [Review Agent](https://github.com/Koushik-Ambadi/reviewAgent) · [Code Migration](https://github.com/Koushik-Ambadi/code-migration) · [Visualisation Tool](https://github.com/Koushik-Ambadi/visualisationTool) |
+| Python services, typed APIs & data modelling | [Personal Assistant](https://github.com/Koushik-Ambadi/personal-assistant) · [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service) |
+| MCP tools & bounded agent workflows | [Review MCP](https://github.com/Koushik-Ambadi/review_mcp) · [Reusable Agent Skills](https://github.com/Koushik-Ambadi/skills) |
+| ML/LLM experiments & evaluation | [LLM Fine-tuning](https://github.com/Koushik-Ambadi/llm-finetuning) · [AI Server Harness](https://github.com/Koushik-Ambadi/ai-server-harness) · [BMW Tasks](https://github.com/Koushik-Ambadi/bmw_tasks) |
+| Data pipelines, analytics & operational automation | [Opportunity Intelligence](https://github.com/Koushik-Ambadi/webscraping) · [IPO Alerts](https://github.com/Koushik-Ambadi/ipo-alerts) · [Quantitative Portfolio Analytics](https://github.com/Koushik-Ambadi/QuantPortfolioAnalytics) |
+
+These links show where each capability appears; they are not self-ratings. Detailed architecture, setup, tests, results, and limitations belong in each project’s README.
+
+## Representative work
+
+### [TestRX Retriever](https://github.com/Koushik-Ambadi/testrx_retriever)
+
+A retrieval research project built around one controlled technical manual: canonical parsing, provenance-rich chunks, a frozen question set, comparable lexical and dense strategies, reranking, and explicit evaluation boundaries. Its separate [service repository](https://github.com/Koushik-Ambadi/testrxProduction) owns the later FastAPI, Qdrant, SQLite, and container boundary.
+
+### [Review Agent](https://github.com/Koushik-Ambadi/reviewAgent)
+
+A policy-driven review and code-intelligence system for embedded C repositories. It combines compilation-aware facts, canonical graph projections, bounded exploration, review evidence, and model-assisted remediation while preserving the distinction between structural evidence and proven runtime semantics.
+
+### [Personal Assistant](https://github.com/Koushik-Ambadi/personal-assistant)
+
+A modular Python application exploring typed domain services, MCP coordination, durable local data, offline-first interfaces, and regression fixtures. It is useful evidence of application boundaries and reliability work; it is not presented as proof of internet-scale operation.
+
+### [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service)
+
+A FastAPI workflow that prefers governed terminology, uses an LLM only to propose missing names, and requires approval before acceptance—one compact example of deterministic-first AI integration.
+
+## Selected labs
+
+Earlier and narrower projects remain useful when they answer a distinct engineering question: [Simulink model generation](https://github.com/Koushik-Ambadi/SimulinkModelGenAI), [multi-agent simulation](https://github.com/Koushik-Ambadi/multi-agent-system), [computer-vision checkout](https://github.com/Koushik-Ambadi/autoCheckOutVision), and [predictive network maintenance](https://github.com/Koushik-Ambadi/predictive-Network-Maintenance). I treat these as experiments, not equivalent to the representative systems above.
 
 ## How I work
 
-- Keep source data and deterministic rules authoritative.
-- Make important claims traceable to code, tests, experiments, or decisions.
-- Record trade-offs, failed approaches, and limitations—not only successful paths.
-- Treat prototypes, verified applications, and production systems as different maturity levels.
-- Prefer small, typed boundaries and reproducible fixtures over opaque end-to-end behavior.
+- Separate verified facts, measurements, interpretations, and open questions.
+- Prefer typed boundaries, reproducible fixtures, explicit failure behavior, and auditable state.
+- Preserve decisions, rejected alternatives, rollbacks, and limitations—not only the final design.
+- Match claims to project maturity: research, prototype, verified application, and production operation are different things.
 
-## Current technical focus
-
-Python is the common thread across my work, frequently with FastAPI, Pydantic, SQLite, retrieval and ranking libraries, MCP, Docker, and synthetic regression fixtures. I’m currently deepening source-grounded retrieval, code intelligence, dependable agent workflows, and evaluation systems.
-
-The pinned repositories below are the best starting points for implementation details and project history.
+Python is the common thread across most of this work, with FastAPI, Pydantic, SQLite, Docker, retrieval and ranking tools, compiler interfaces, MCP, and synthetic regression fixtures used where the problem calls for them.

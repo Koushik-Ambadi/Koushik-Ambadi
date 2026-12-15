@@ -9,11 +9,11 @@ My recurring design principle is simple: learned models can propose or rank, but
 | Capability | Evidence in public projects |
 |---|---|
 | Retrieval, RAG foundations & evaluation | [TestRX Retriever](https://github.com/Koushik-Ambadi/testrx_retriever) · [TestRX service](https://github.com/Koushik-Ambadi/testrxProduction) |
-| Compiler-backed code intelligence & migration | [Review Agent](https://github.com/Koushik-Ambadi/reviewAgent) · [Code Migration](https://github.com/Koushik-Ambadi/code-migration) · [Visualisation Tool](https://github.com/Koushik-Ambadi/visualisationTool) |
-| Python services, typed APIs & data modelling | [Personal Assistant](https://github.com/Koushik-Ambadi/personal-assistant) · [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service) |
-| MCP tools & bounded agent workflows | [Review MCP](https://github.com/Koushik-Ambadi/review_mcp) · [Reusable Agent Skills](https://github.com/Koushik-Ambadi/skills) |
-| ML/LLM experiments & evaluation | [LLM Fine-tuning](https://github.com/Koushik-Ambadi/llm-finetuning) · [AI Server Harness](https://github.com/Koushik-Ambadi/ai-server-harness) · [BMW Tasks](https://github.com/Koushik-Ambadi/bmw_tasks) |
-| Data pipelines, analytics & operational automation | [Opportunity Intelligence](https://github.com/Koushik-Ambadi/webscraping) · [IPO Alerts](https://github.com/Koushik-Ambadi/ipo-alerts) · [Quantitative Portfolio Analytics](https://github.com/Koushik-Ambadi/QuantPortfolioAnalytics) |
+| Compiler-backed code intelligence & structural analysis | [Review Agent](https://github.com/Koushik-Ambadi/reviewAgent) · [Visualisation Tool](https://github.com/Koushik-Ambadi/visualisationTool) · [C Macro Generation](https://github.com/Koushik-Ambadi/generateCmacros) |
+| Python services, typed APIs & governed data | [TestRX service](https://github.com/Koushik-Ambadi/testrxProduction) · [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service) |
+| MCP tools & bounded agent interfaces | [Review MCP](https://github.com/Koushik-Ambadi/review_mcp) |
+| ML/LLM inference & evaluation harnesses | [AI Server Harness](https://github.com/Koushik-Ambadi/ai-server-harness) · [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service) |
+| Data extraction, transformation & reporting | [Opportunity Intelligence](https://github.com/Koushik-Ambadi/webscraping) · [Report Generation](https://github.com/Koushik-Ambadi/reportGeneration) · [Photo Album](https://github.com/Koushik-Ambadi/photo_album) |
 
 These links show where each capability appears; they are not self-ratings. Detailed architecture, setup, tests, results, and limitations belong in each project’s README.
 
@@ -27,9 +27,9 @@ A retrieval research project built around one controlled technical manual: canon
 
 A policy-driven review and code-intelligence system for embedded C repositories. It combines compilation-aware facts, canonical graph projections, bounded exploration, review evidence, and model-assisted remediation while preserving the distinction between structural evidence and proven runtime semantics.
 
-### [Personal Assistant](https://github.com/Koushik-Ambadi/personal-assistant)
+### [Review MCP](https://github.com/Koushik-Ambadi/review_mcp)
 
-A modular Python application exploring typed domain services, MCP coordination, durable local data, offline-first interfaces, and regression fixtures. It is useful evidence of application boundaries and reliability work; it is not presented as proof of internet-scale operation.
+A focused MCP boundary over saved review evidence, policies, and tools. It keeps the interface separate from the deeper analysis authority and makes error behavior explicit; live-client and deployment evidence remain limited.
 
 ### [Variable Naming Service](https://github.com/Koushik-Ambadi/variable-naming-service)
 
@@ -37,7 +37,7 @@ A FastAPI workflow that prefers governed terminology, uses an LLM only to propos
 
 ## Selected labs
 
-Earlier and narrower projects remain useful when they answer a distinct engineering question: [Simulink model generation](https://github.com/Koushik-Ambadi/SimulinkModelGenAI), [multi-agent simulation](https://github.com/Koushik-Ambadi/multi-agent-system), [computer-vision checkout](https://github.com/Koushik-Ambadi/autoCheckOutVision), and [predictive network maintenance](https://github.com/Koushik-Ambadi/predictive-Network-Maintenance). I treat these as experiments, not equivalent to the representative systems above.
+Earlier and narrower projects remain useful when they answer a distinct engineering question: [AI inference measurement](https://github.com/Koushik-Ambadi/ai-server-harness), [structural call-graph exploration](https://github.com/Koushik-Ambadi/visualisationTool), and [C macro generation](https://github.com/Koushik-Ambadi/generateCmacros). I treat these as experiments, not equivalent to the representative systems above.
 
 ## How I work
 

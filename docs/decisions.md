@@ -41,3 +41,12 @@
 - Why: GitHub recommends showcasing skills and 3–5 best projects, while reviewer discussions consistently favor a few understandable, well-documented projects over exhaustive repository or badge inventories. The capability map preserves breadth without treating every project as equally mature.
 - Rejected alternative: list every repository or give all projects equal descriptions. This would weaken scanability, blur maturity differences, and duplicate information owned by project READMEs.
 - Reconsideration trigger: a dedicated public portfolio index or a materially different target audience can own broader project-level navigation.
+
+## PROFILE-D006 — Whole-engineer story with bounded private-work representation
+
+- Date: 2026-12-16
+- Status: accepted
+- Decision: present a fuller engineering identity in 600–900 progressively layered words. Public projects receive links and detailed summaries; private work may appear only as clearly labeled, generalized engineering scope without repository links, sensitive identities, proprietary details, or unsupported outcomes.
+- Why: public visibility determines inspectability, not whether work contributed to engineering experience. Omitting all private work produces an incomplete picture; naming or linking it can create privacy, access, and attribution problems.
+- Rejected alternatives: a public-only story, which underrepresents experience; an unrestricted long-form autobiography, which weakens scanability; and private repository names with dead links, which frustrate readers and expose unnecessary metadata.
+- Reconsideration trigger: explicit publication approval makes a private project public, or a dedicated portfolio/case-study surface becomes the better owner for long-form detail.

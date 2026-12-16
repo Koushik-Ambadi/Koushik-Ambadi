@@ -13,12 +13,17 @@ The profile gives recruiters, engineers, and collaborators a truthful 30–90 se
 Use progressive depth:
 
 1. a short identity and positioning statement;
-2. a compact capability-to-evidence map covering the current core skill families;
-3. 3–5 representative projects with a problem, engineering approach, and material boundary;
-4. an optional selected-labs route for evidence-gated experiments that add distinct signal;
-5. recurring engineering practices and a compact technology context.
+2. a visual, compact overview of current capability families;
+3. 3–5 representative public projects with a problem, engineering approach, and material boundary;
+4. generalized private-work summaries that improve the portfolio picture without revealing sensitive identities, links, or unsupported outcomes;
+5. an evidence map, recurring engineering practices, and an optional collapsed route to supporting experiments;
+6. current technical direction and compact technology context.
 
 The profile explains what to inspect. Each linked project README owns setup, architecture, tests, results, history, and detailed limitations.
+
+Use 600–900 words as the normal range when both public and private work are represented. This is a design budget, not a target to fill. Review above 1,100 words or when the first 250 words no longer communicate identity, focus, and strongest evidence. Tables, short labels, restrained icons, and `<details>` may improve navigation; decorative badge walls, auto-generated statistics, and animation should not compete with the work.
+
+Private work may be included only when the underlying KB evidence is sufficient and the description is generalized. Label it private, omit inaccessible links and unapproved project/client names, remove proprietary implementation details, and preserve material maturity or verification limits.
 
 ## Significance gate
 

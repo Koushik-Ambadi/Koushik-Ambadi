@@ -1,6 +1,6 @@
 # GitHub profile downstream contract
 
-This repository is the public GitHub-profile downstream for Koushik Ambadi. Its `README.md` is a concise discovery page, not a resume, private knowledge dump, exhaustive project catalog, or chronological activity feed.
+This repository is the public GitHub-profile downstream for Ambadi Koushik. Its `README.md` is a concise discovery page, not a resume, private knowledge dump, exhaustive project catalog, or chronological activity feed.
 
 ## Authorities
 

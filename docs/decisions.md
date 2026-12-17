@@ -50,3 +50,11 @@
 - Why: public visibility determines inspectability, not whether work contributed to engineering experience. Omitting all private work produces an incomplete picture; naming or linking it can create privacy, access, and attribution problems.
 - Rejected alternatives: a public-only story, which underrepresents experience; an unrestricted long-form autobiography, which weakens scanability; and private repository names with dead links, which frustrate readers and expose unnecessary metadata.
 - Reconsideration trigger: explicit publication approval makes a private project public, or a dedicated portfolio/case-study surface becomes the better owner for long-form detail.
+
+## PROFILE-D007 — Name-order alignment and portfolio cross-linking
+
+- Date: 2026-12-17
+- Status: accepted
+- Decision: align the profile display heading to `Ambadi Koushik` (`PWP-C015`) and add prominent navigation and case-study links to the dedicated public portfolio (`https://koushik-ambadi.github.io/`, `/work`, `/notes`, `/contact`) while staying within the 600–900 word budget.
+- Why: resolves the public name-order mismatch and routes readers seeking deeper architecture, experiment logs, and contact context to the canonical static portfolio without bloating the GitHub profile README.
+- Reconsideration trigger: the portfolio domain changes or selected representative projects rotate.
